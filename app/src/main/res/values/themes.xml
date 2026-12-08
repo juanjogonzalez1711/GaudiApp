@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.GaudiApp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/gaudi_azul_principal</item>
+        <item name="colorPrimaryVariant">@color/gaudi_azul_oscuro</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gaudi_terracota</item>
+        <item name="android:windowBackground">@color/gaudi_crema_fondo</item>
+    </style>
+
+    <style name="Theme.GaudiApp.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.GaudiApp.AppBarOverlay" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar" />
+
+    <style name="Theme.GaudiApp.PopupOverlay" parent="ThemeOverlay.MaterialComponents.Light" />
+
+    <style name="TituloSeccionGaudi">
+        <item name="android:textColor">@color/gaudi_azul_oscuro</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+</resources>

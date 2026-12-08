@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_alta"
+        android:title="@string/opcion_alta"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_baja"
+        android:title="@string/opcion_baja"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_modificacion"
+        android:title="@string/opcion_modificacion"
+        app:showAsAction="never" />
+</menu>

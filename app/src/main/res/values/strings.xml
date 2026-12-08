@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">GaudiApp</string>
+    <string name="navigation_drawer_open">Abrir menú lateral</string>
+    <string name="navigation_drawer_close">Cerrar menú lateral</string>
+
+    <!-- Opciones de navegación (Menú lateral e inferior) -->
+    <string name="menu_vida">Vida</string>
+    <string name="menu_sagrada_familia">Sagrada Familia</string>
+    <string name="menu_otras_obras">Otras obras</string>
+    <string name="menu_legado">Legado</string>
+
+    <!-- Cabecera Navigation Drawer -->
+    <string name="nav_header_title">Antoni Gaudí</string>
+    <string name="nav_header_subtitle">Arquitecto Modernista (1852 - 1926)</string>
+
+    <!-- Menú de opciones (Tres puntos) -->
+    <string name="opcion_alta">Alta</string>
+    <string name="opcion_baja">Baja</string>
+    <string name="opcion_modificacion">Modificación</string>
+    <string name="msg_opcion_elegida">Opción elegida: %s</string>
+
+    <!-- Contenidos de cada sección -->
+    <string name="titulo_vida">Vida y Juventud de Antoni Gaudí</string>
+    <string name="texto_vida">Antoni Gaudí i Cornet nació el 25 de junio de 1852 en Reus (Tarragona). Desde su infancia mostró un profundo interés por la naturaleza, observando sus formas orgánicas y geométricas. Se trasladó a Barcelona para cursar sus estudios universitarios en la Escuela Técnica Superior de Arquitectura, donde destacó por su genio creativo e inquietudes renovadoras que sentaron las bases del modernismo catalán.</string>
+
+    <string name="titulo_sagrada_familia">El Templo Expiatorio de la Sagrada Familia</string>
+    <string name="texto_sagrada_familia">En 1883 Gaudí asumió la dirección de las obras de la Sagrada Familia, transformando por completo el proyecto neogótico inicial. Dedicó más de cuarenta años de su vida —y los últimos en exclusiva— a diseñar una estructura revolucionaria basada en columnas arborescentes, bóvedas hiperboloides y fachadas cargadas de simbolismo religioso y naturalista.</string>
+
+    <string name="titulo_otras_obras">Otras Obras Arquitectónicas</string>
+    <string name="texto_otras_obras">Además de la Sagrada Familia, Gaudí dejó obras maestras declaradas Patrimonio de la Humanidad por la UNESCO: el Park Güell con su famoso banco ondulado de trencadís, la Casa Batlló en el Paseo de Gracia, La Pedrera (Casa Milà) con su fachada de piedra sin líneas rectas, el Palau Güell y la Cripta de la Colonia Güell.</string>
+
+    <string name="titulo_legado">Legado y Evolución Tras su Muerte</string>
+    <string name="texto_legado">Tras su fallecimiento en junio de 1926, las obras continuaron siguiendo sus planos y maquetas de yeso, a pesar de los daños sufridos durante la Guerra Civil en 1936. Generaciones de arquitectos han proseguido su construcción incorporando tecnología digital y nuevos materiales, consolidando el templo como el gran icono arquitectónico de Barcelona.</string>
+
+    <!-- Content Descriptions -->
+    <string name="fab_content_description">Acción</string>
+    <string name="image_view_item_transform_content_description">Imagen del elemento</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
